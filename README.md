@@ -44,10 +44,8 @@
 ### 📈 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=WandersonTechnology&show_icons=true&count_private=true&include_all_commits=true&theme=github_dark&hide_border=true&locale=pt-br" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=WandersonTechnology&layout=compact&langs_count=6&theme=github_dark&hide_border=true&locale=pt-br" alt="Linguagens mais usadas" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=WandersonTechnology&theme=github-compact&hide_border=true&area=true" alt="Gráfico de atividade" />
 </p>
-
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=WandersonTechnology&theme=github-dark-blue&hide_border=true&locale=pt_BR" alt="GitHub Streak" />
 </p>
