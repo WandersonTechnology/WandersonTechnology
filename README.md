@@ -43,9 +43,6 @@
 
 ### 📈 GitHub Stats
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=WandersonTechnology&theme=github-compact&hide_border=true&area=true" alt="Gráfico de atividade" />
-</p>
-<p align="center">
+p align="center">
   <img src="https://streak-stats.demolab.com?user=WandersonTechnology&theme=github-dark-blue&hide_border=true&locale=pt_BR" alt="GitHub Streak" />
 </p>
