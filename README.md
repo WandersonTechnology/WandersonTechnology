@@ -43,6 +43,6 @@
 
 ### 📈 GitHub Stats
 
-p align="center">
+<p align="center">
   <img src="https://streak-stats.demolab.com?user=WandersonTechnology&theme=github-dark-blue&hide_border=true&locale=pt_BR" alt="GitHub Streak" />
 </p>
